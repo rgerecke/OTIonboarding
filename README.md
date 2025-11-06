@@ -9,6 +9,10 @@ Here are few guides to get you started:
 - [Repository Best Practices](repository_bestpractices.md)
 - [Helpful Resources](helpful_resources.md)
 
+The easiest way to install developer tools on OTI workstations is by requesting logged administrative access to your desktop, which is managed through a program called Delinea.
+
+- [Delinea Set-up](delinea-setup.md)
+
 Depending on which language you prefer to program in, here are some guides on how to set up your environment with the proxy and start a new project:
 
 - R
