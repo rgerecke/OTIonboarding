@@ -202,7 +202,7 @@ If there is anything in the `settings.json` file already, delete it. Then, copy 
     "terminal.integrated.env.windows": {
         // proxy environmental variables
         "HTTP_PROXY": "http://YOUR_HOSTNAME:YOUR_PORT",
-        "HTTPS_PROXY": "http://YOUR_HOSTNAME:YOUR_PORT",
+        "HTTPS_PROXY": "https://YOUR_HOSTNAME:YOUR_PORT",
         "REQUESTS_CA_BUNDLE": "YOUR_PATH_TO_PEM_FILE",
         "UV_NATIVE_TLS": "TRUE",
     },
@@ -210,7 +210,7 @@ If there is anything in the `settings.json` file already, delete it. Then, copy 
         // same exact information as before - you need to replace
         "import os",
         "os.environ['HTTP_PROXY'] = 'http://YOUR_HOSTNAME:YOUR_PORT'",
-        "os.environ['HTTPS_PROXY'] = 'http://YOUR_HOSTNAME:YOUR_PORT'",
+        "os.environ['HTTPS_PROXY'] = 'https://YOUR_HOSTNAME:YOUR_PORT'",
         "os.environ['REQUESTS_CA_BUNDLE'] = 'YOUR_PATH_TO_PEM_FILE'",
         "os.environ['UV_NATIVE_TLS'] = 'TRUE'",
         "! pip install truststore",
